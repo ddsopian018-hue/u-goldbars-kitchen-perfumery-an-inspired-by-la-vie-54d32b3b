@@ -1,9 +1,9 @@
-/* Kitchen Perfumery: original inspired-by recipe, public notes only. */
+/* Kitchen Perfumery v2: bench protocol — weighed g/%, checkpoints, fixes, subs. */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const text =
-  "Inspired by La Vie Est Belle — an original DIY take on its public notes, not the proprietary formula. For 10.00g concentrate: TOP blackcurrant absolute 0.60g, pear oil 0.80g; HEART iris butter 1.20g, jasmine absolute 1.00g, orange blossom absolute 0.80g; BASE praline accord 2.20g, vanilla absolute 1.80g, patchouli oil 0.90g, tonka absolute 0.70g. Weigh on a 0.01g scale into a vial, base first, then heart, then top; swirl 2 minutes. Add 40.00g perfumer's alcohol (50.00g total, 20% parfum), cap, shake gently. Macerate dark and cool 14 days, shaking daily; rest 48h, filter into a spray bottle. Sweet praline-vanilla over powdery iris, brightened by pear-blackcurrant. Safety: patch-test inner elbow 24h first; avoid eyes, broken skin, flames; stop if irritation occurs.";
+  "BENCH PROTOCOL, inspired-by La Vie Est Belle (original, public notes). 10.00g concentrate (g/%): blackcurrant abs .60/6, pear .80/8 | iris butter 1.20/12, jasmine abs 1.00/10, orange-blossom abs .80/8 | praline 2.20/22, vanilla abs 1.80/18, patchouli .90/9, tonka abs .70/7 =100%. Test: ÷5=2.00g +8.00g perfumer's alcohol. On 0.01g scale: base first (viscous anchor), heart next (dissolves absolutes), top last (volatile); swirl 2min, rest 1h. Parfum 10+40g alcohol=50g/20% or EDP 7.5+42.5g=50g/15%. Macerate dark/cool, shake daily: D1 sharp pear-cassis, alcohol bite (normal); D7 iris powder, sweetness rounds—flat? +.10g pear; D14 praline-vanilla fused, dry patchouli—harsh? rest 7d. Fixes: too sweet +.20g iris/-.20g praline; flat top +.10g blackcurrant; harsh patchouli -.30g/+.30g vanilla. Subs: iris butter→iris accord; absolutes→10% dilutions (×10, cut alcohol equally); praline→ethyl maltol+benzoin. Safety: 24h patch test, obey IFRA limits, flammable, avoid eyes; label name/date/%.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
